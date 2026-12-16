@@ -1,0 +1,22 @@
+name: Tarea técnica
+description: Tarea de una historia
+labels: ["tarea"]
+body:
+  - type: textarea
+    id: campo0
+    attributes:
+      label: Historia relacionada
+    validations:
+      required: true
+  - type: textarea
+    id: campo1
+    attributes:
+      label: Descripción
+    validations:
+      required: true
+  - type: textarea
+    id: campo2
+    attributes:
+      label: Criterio de terminado
+    validations:
+      required: true

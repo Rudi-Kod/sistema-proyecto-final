@@ -1,0 +1,22 @@
+name: Historia de usuario
+description: Nueva historia
+labels: ["historia"]
+body:
+  - type: textarea
+    id: campo0
+    attributes:
+      label: Historia (Como, quiero, para)
+    validations:
+      required: true
+  - type: textarea
+    id: campo1
+    attributes:
+      label: Criterios de aceptación (Given-When-Then)
+    validations:
+      required: true
+  - type: textarea
+    id: campo2
+    attributes:
+      label: Tareas
+    validations:
+      required: true

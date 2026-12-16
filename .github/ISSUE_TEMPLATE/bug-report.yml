@@ -1,0 +1,22 @@
+name: Reporte de error
+description: Defecto encontrado
+labels: ["bug"]
+body:
+  - type: textarea
+    id: campo0
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
+  - type: textarea
+    id: campo1
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    id: campo2
+    attributes:
+      label: Resultado obtenido
+    validations:
+      required: true
